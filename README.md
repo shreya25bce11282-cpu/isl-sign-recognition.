@@ -1,4 +1,14 @@
-# ISL sign recognition: full pipeline (Exhibition 2)
+# ISL sign recognition
+
+## Status (Review 1)
+
+| Part | Status |
+|---|---|
+| Webcam and video to skeleton | Done |
+| OpenHands LSTM checkpoint on full INCLUDE test set | 50.86% (below the paper, being checked) |
+| Our pipeline (extraction, ST-GCN training, evaluation, demo) | Written, not yet trained on real data |
+| Experiments and live recognition demo | Planned |
+
 
 Videos -> skeleton points (MediaPipe) -> ST-GCN model (PyTorch) -> results, analysis, live webcam demo.
 
@@ -12,7 +22,7 @@ cd path\to\isl_project
 pip install torch matplotlib
 ```
 
-Do not upgrade numpy or mediapipe (keep mediapipe 0.10.14, numpy below 2).
+Do not upgrade numpy or mediapipe (keep mediapipe 0.10.21, numpy below 2).
 
 ## 1. Put the videos in folders
 
