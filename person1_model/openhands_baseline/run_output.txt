@@ -1,0 +1,10 @@
+
+Found 263 classes in test splits
+
+WARNING: Skipping MVI_4650.MOV assuming not present
+
+Loading checkpoint from: C:/Users/prajakta singh/OneDrive/openhands_work/include_lstm/include/lstm/epoch=294-step=63719.ckpt
+
+Accuracy for 816 samples in None: 50.85784149169922%
+
+Average of class-wise accuracies: 50.85784149169922%
